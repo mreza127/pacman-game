@@ -54,6 +54,13 @@ Three difficulty modes (**Easy, Normal, Hard**) affect:
 
 ---
 
+## 🧠 Implementation Highlights
+
+- **Ghost pathfinding:** a distance field is computed over the grid toward a target tile, and each ghost steps to the neighbor closest to it.
+- **Behaviors:** ghosts chase Pacman, wander to random targets, or return to base after being eaten.
+- **Modular design:** map, player, ghost, menu, drawing and score logic live in separate C modules.
+
+
 ## 🚀 Building From Source
 
 ### Prerequisites
